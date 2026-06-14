@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WeatherPro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar">
+    <div class="logo">
+        <i class="fa-solid fa-cloud-sun"></i>
+        WeatherPro
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#weather">Weather</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#footer">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+    <h1>Live Weather Forecast</h1>
+    <p>
+        Get real-time weather updates from anywhere
+        in the world.
+    </p>
+</section>
+
+<!-- Weather Section -->
+
+<section id="weather">
+
+<div class="weather-container">
+
+    <h2>Check Weather</h2>
+
+    <div class="search-box">
+
+        <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter City Name">
+
+        <button onclick="getWeather()">
+            Search
+        </button>
+
+        <button onclick="getLocationWeather()">
+            Use My Location
+        </button>
+
+    </div>
+
+    <div class="weather-card">
+
+        <img id="weatherIcon">
+
+        <h2 id="city">City Name</h2>
+
+        <h1 id="temp">--°C</h1>
+
+        <p id="description">
+            Weather Description
+        </p>
+
+        <div class="details">
+
+            <div class="detail-box">
+                <i class="fa-solid fa-droplet"></i>
+                <span id="humidity">0%</span>
+                <p>Humidity</p>
+            </div>
+
+            <div class="detail-box">
+                <i class="fa-solid fa-wind"></i>
+                <span id="wind">0 km/h</span>
+                <p>Wind</p>
+            </div>
+
+            <div class="detail-box">
+                <i class="fa-solid fa-temperature-three-quarters"></i>
+                <span id="feels">0°C</span>
+                <p>Feels Like</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about" class="about">
+<h2>About WeatherPro</h2>
+
+<p>
+WeatherPro provides accurate real-time weather
+information using modern weather APIs.
+Search any city or use your current location.
+</p>
+
+</section>
+
+<!-- Footer -->
+
+<footer id="footer">
+
+<h3>WeatherPro</h3>
+
+<div class="socials">
+
+<a href="#"><i class="fab fa-facebook"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-whatsapp"></i></a>
+
+</div>
+
+<p>© 2026 WeatherPro. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
